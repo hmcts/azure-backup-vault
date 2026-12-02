@@ -60,6 +60,9 @@ variable "backup_vaults" {
       scope                = string
       role_definition_name = string
     })), {})
+
+    # Action groups that receive the vault's built-in Azure Backup alerts
+    alert_action_group_ids = optional(list(string), [])
   }))
 }
 
