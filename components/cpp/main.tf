@@ -52,6 +52,8 @@ module "backup_vaults" {
 
   role_assignments = try(each.value.role_assignments, {})
 
+  alert_action_group_ids = try(each.value.alert_action_group_ids, [])
+
   namespace   = var.namespace
   costcode    = var.costcode
   owner       = var.owner
