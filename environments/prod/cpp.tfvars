@@ -25,6 +25,9 @@ backup_vaults = {
     crit4_5_monthly_retention_duration = "P2M"
     crit4_5_yearly_retention_duration  = "P1Y"
 
+    # DevOps Teams channel (cpp-terraform-azurerm-mgmt)
+    alert_action_group_ids = ["/subscriptions/9ab65d81-930d-4cc0-a93d-367e14676bc0/resourceGroups/RG-MPD-PRD-INT-01/providers/Microsoft.Insights/actionGroups/devopsAlertsTeams"]
+
     role_assignments = {
       "reader-RG-PRD-CCM-01" = {
         scope                = "/subscriptions/9ab65d81-930d-4cc0-a93d-367e14676bc0/resourceGroups/RG-PRD-CCM-01"
